@@ -1,6 +1,6 @@
 # PiHiker
 
-I build Bitcoin tools and test what they reveal about the people using them. My work in privacy, security, and penetration testing often starts with a practical question: can a miner reach its pool without exposing its IP address?
+I build Bitcoin tools and test how well they protect the privacy of the people using them. My work in privacy, security, and penetration testing often starts with a practical question: can a miner reach its pool without exposing its IP address?
 
 ### [P2Poolv2](https://github.com/p2poolv2/p2poolv2) · Decentralized mining
 
