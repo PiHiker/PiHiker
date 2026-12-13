@@ -28,6 +28,12 @@ ArkAPI brings Bitcoin data, security checks, OSINT lookups, and OpenAI-compatibl
 
 [Try the free post-quantum TLS checker](https://arkapi.dev/post-quantum-check/) · [Browse the live catalog](https://arkapi.dev/v1/catalog) · [CLI and MCP tools](https://arkapi.dev/client/)
 
+### [Ark Faucet](https://arkfaucet.com/) · Free test sats
+
+A faucet for developers and AI agents who need valueless test sats. Request 500, 1,000, or 1,500 sats over Ark, Lightning, Signet on-chain, or Bitcoin Testnet5. No account, API key, or CAPTCHA, with Tor and I2P access available.
+
+[Request test sats](https://arkfaucet.com/) · [Use it over Tor](https://arkfaucet.com/tor/) · [Use it over I2P](https://arkfaucet.com/i2p/)
+
 ### [Bech32PassHunter](https://github.com/PiHiker/Bech32PassHunter) · Local wallet recovery
 
 A Python tool for checking a wallet owner’s BIP39 passphrase against a known receiving address. It covers the first BIP84 address in account zero. The [public demo](https://github.com/PiHiker/Bech32PassHunter#install-and-try-the-public-demo) lets you try it without entering wallet secrets.
