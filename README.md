@@ -14,13 +14,13 @@ In review: opt-in onion-only peering over Tor ([#812](https://github.com/p2poolv
 
 [All merged PRs](https://github.com/p2poolv2/p2poolv2/pulls?q=is%3Apr+author%3APiHiker+is%3Amerged)
 
-### [ArkPool Gateway](https://github.com/PiHiker/arkpool-gateway) · SV2 Mining over Tor
+### [ArkPool Gateway](https://gitlab.com/arkpool/arkpool-gateway) · SV2 Mining over Tor
 
 The gateway sits between a miner and [ArkPool](https://arkpool.org/). It sends pool traffic over Tor without falling back to a direct connection. The pool handles payouts over Ark; the gateway never needs wallet keys.
 
-ArkPool may have been the first Bitcoin mining pool to offer native Stratum V2 (SV2) over a Tor onion service. The [gateway documentation](https://github.com/PiHiker/arkpool-gateway/blob/main/docs/NATIVE_V2.md) describes the connection; historical priority is unconfirmed.
+ArkPool may have been the first Bitcoin mining pool to offer native Stratum V2 (SV2) over a Tor onion service. The [gateway documentation](https://gitlab.com/arkpool/arkpool-gateway/-/blob/main/docs/NATIVE_V2.md) describes the connection; historical priority is unconfirmed.
 
-[Read the gateway guide](https://github.com/PiHiker/arkpool-gateway#readme) · [Development and issues on GitLab](https://gitlab.com/arkpool/arkpool-gateway)
+[Read the gateway guide](https://gitlab.com/arkpool/arkpool-gateway#readme) · [GitHub mirror](https://github.com/PiHiker/arkpool-gateway)
 
 ### [ArkAPI](https://arkapi.dev/) · Pay per call
 
