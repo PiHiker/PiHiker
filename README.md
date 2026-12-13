@@ -2,6 +2,18 @@
 
 I build Bitcoin tools and test what they reveal about the people using them. My work in privacy, security, and penetration testing often starts with a practical question: can a miner reach its pool without exposing its IP address?
 
+### [P2Poolv2](https://github.com/p2poolv2/p2poolv2) · Decentralized mining
+
+I contribute to P2Poolv2, a peer-to-peer Bitcoin mining pool where miners share rewards without a central operator. 13 merged pull requests so far, mostly network robustness, config safety, and miner compatibility:
+
+- **Peer-to-peer:** reject trailing bytes in framed messages ([#864](https://github.com/p2poolv2/p2poolv2/pull/864)), rotate stale-tip retry peers ([#847](https://github.com/p2poolv2/p2poolv2/pull/847)), honor dial timeouts ([#850](https://github.com/p2poolv2/p2poolv2/pull/850)), deduplicate reconnect peers ([#913](https://github.com/p2poolv2/p2poolv2/pull/913)), log why connections close ([#858](https://github.com/p2poolv2/p2poolv2/pull/858))
+- **Startup safety:** reject bad config values early ([#895](https://github.com/p2poolv2/p2poolv2/pull/895), [#910](https://github.com/p2poolv2/p2poolv2/pull/910)), return log file errors instead of panicking ([#902](https://github.com/p2poolv2/p2poolv2/pull/902)), bind every resolved address ([#903](https://github.com/p2poolv2/p2poolv2/pull/903)), accept hostnames for the API ([#829](https://github.com/p2poolv2/p2poolv2/pull/829))
+- **Dependencies:** snow bump for RUSTSEC-2026-0626 ([#852](https://github.com/p2poolv2/p2poolv2/pull/852))
+
+In review: opt-in onion-only peering over Tor ([#812](https://github.com/p2poolv2/p2poolv2/pull/812)), Proto rig compatibility ([#917](https://github.com/p2poolv2/p2poolv2/pull/917)), and a Hydrapool coinbase cleanup ([#916](https://github.com/p2poolv2/p2poolv2/pull/916)).
+
+[All merged PRs](https://github.com/p2poolv2/p2poolv2/pulls?q=is%3Apr+author%3APiHiker+is%3Amerged)
+
 ### [ArkPool Gateway](https://github.com/PiHiker/arkpool-gateway) · SV2 Mining over Tor
 
 The gateway sits between a miner and [ArkPool](https://arkpool.org/). It sends pool traffic over Tor without falling back to a direct connection. The pool handles payouts over Ark; the gateway never needs wallet keys.
