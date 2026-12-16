@@ -10,7 +10,7 @@ I contribute to P2Poolv2, a peer-to-peer Bitcoin mining pool where miners share 
 - **Startup safety:** reject bad config values early ([#895](https://github.com/p2poolv2/p2poolv2/pull/895), [#910](https://github.com/p2poolv2/p2poolv2/pull/910)), return log file errors instead of panicking ([#902](https://github.com/p2poolv2/p2poolv2/pull/902)), bind every resolved address ([#903](https://github.com/p2poolv2/p2poolv2/pull/903)), accept hostnames for the API ([#829](https://github.com/p2poolv2/p2poolv2/pull/829))
 - **Dependencies:** snow bump for RUSTSEC-2026-0626 ([#852](https://github.com/p2poolv2/p2poolv2/pull/852))
 
-In review: opt-in onion-only peering over Tor ([#812](https://github.com/p2poolv2/p2poolv2/pull/812)), Proto rig compatibility ([#917](https://github.com/p2poolv2/p2poolv2/pull/917)), and a Hydrapool coinbase cleanup ([#916](https://github.com/p2poolv2/p2poolv2/pull/916)).
+In review: opt-in onion-only peering over Tor ([#812](https://github.com/p2poolv2/p2poolv2/pull/812)) and a Hydrapool coinbase cleanup ([#916](https://github.com/p2poolv2/p2poolv2/pull/916)).
 
 [All merged PRs](https://github.com/p2poolv2/p2poolv2/pulls?q=is%3Apr+author%3APiHiker+is%3Amerged)
 
