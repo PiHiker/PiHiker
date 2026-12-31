@@ -4,15 +4,17 @@ I build Bitcoin tools and test how well they protect the privacy of the people u
 
 ### [P2Poolv2](https://github.com/p2poolv2/p2poolv2) · Decentralized mining
 
-I contribute to P2Poolv2, a peer-to-peer Bitcoin mining pool where miners share rewards without a central operator. 13 merged pull requests so far, mostly network robustness, config safety, and miner compatibility:
+I contribute to P2Poolv2, a peer-to-peer Bitcoin mining pool where miners share rewards without a central operator. I had 29 merged pull requests as of December 30, 2026. Some highlights:
 
-- **Peer-to-peer:** reject trailing bytes in framed messages ([#864](https://github.com/p2poolv2/p2poolv2/pull/864)), rotate stale-tip retry peers ([#847](https://github.com/p2poolv2/p2poolv2/pull/847)), honor dial timeouts ([#850](https://github.com/p2poolv2/p2poolv2/pull/850)), deduplicate reconnect peers ([#913](https://github.com/p2poolv2/p2poolv2/pull/913)), log why connections close ([#858](https://github.com/p2poolv2/p2poolv2/pull/858))
-- **Startup safety:** reject bad config values early ([#895](https://github.com/p2poolv2/p2poolv2/pull/895), [#910](https://github.com/p2poolv2/p2poolv2/pull/910)), return log file errors instead of panicking ([#902](https://github.com/p2poolv2/p2poolv2/pull/902)), bind every resolved address ([#903](https://github.com/p2poolv2/p2poolv2/pull/903)), accept hostnames for the API ([#829](https://github.com/p2poolv2/p2poolv2/pull/829))
+- **Peer-to-peer:** reject trailing bytes in framed messages ([#864](https://github.com/p2poolv2/p2poolv2/pull/864)), rotate stale-tip retry peers ([#847](https://github.com/p2poolv2/p2poolv2/pull/847)), honor dial timeouts ([#850](https://github.com/p2poolv2/p2poolv2/pull/850)), deduplicate reconnect peers ([#913](https://github.com/p2poolv2/p2poolv2/pull/913)), skip loopback ports in address detection ([#980](https://github.com/p2poolv2/p2poolv2/pull/980))
+- **Mining and metrics:** count open connections per worker ([#965](https://github.com/p2poolv2/p2poolv2/pull/965)), clear workers after a connection reset ([#961](https://github.com/p2poolv2/p2poolv2/pull/961)), report why Bitcoin Core rejects a block ([#931](https://github.com/p2poolv2/p2poolv2/pull/931)), limit found block gauges to the latest 100 ([#974](https://github.com/p2poolv2/p2poolv2/pull/974))
+- **Startup and config:** reject bad config values early ([#895](https://github.com/p2poolv2/p2poolv2/pull/895), [#910](https://github.com/p2poolv2/p2poolv2/pull/910)), return errors instead of panicking ([#902](https://github.com/p2poolv2/p2poolv2/pull/902), [#919](https://github.com/p2poolv2/p2poolv2/pull/919), [#921](https://github.com/p2poolv2/p2poolv2/pull/921)), bind every resolved address ([#903](https://github.com/p2poolv2/p2poolv2/pull/903)), accept hostnames for the API ([#829](https://github.com/p2poolv2/p2poolv2/pull/829))
+- **Command line:** show the genesis hash in offline info ([#976](https://github.com/p2poolv2/p2poolv2/pull/976)), reject usernames that cannot log in ([#932](https://github.com/p2poolv2/p2poolv2/pull/932))
 - **Dependencies:** snow bump for RUSTSEC-2026-0626 ([#852](https://github.com/p2poolv2/p2poolv2/pull/852))
 
-In review: opt-in onion-only peering over Tor ([#812](https://github.com/p2poolv2/p2poolv2/pull/812)) and a Hydrapool coinbase cleanup ([#916](https://github.com/p2poolv2/p2poolv2/pull/916)).
+In review: keep rejected shares from raising miner difficulty ([#1037](https://github.com/p2poolv2/p2poolv2/pull/1037)), keep the best share record across restarts ([#925](https://github.com/p2poolv2/p2poolv2/pull/925)), and opt-in onion-only peering over Tor ([#812](https://github.com/p2poolv2/p2poolv2/pull/812)).
 
-[All merged PRs](https://github.com/p2poolv2/p2poolv2/pulls?q=is%3Apr+author%3APiHiker+is%3Amerged)
+[All merged PRs](https://github.com/p2poolv2/p2poolv2/pulls?q=is%3Apr+author%3APiHiker+is%3Amerged) · [Open PRs](https://github.com/p2poolv2/p2poolv2/pulls?q=is%3Apr+author%3APiHiker+is%3Aopen)
 
 ### [ArkPool Gateway](https://gitlab.com/arkpool/arkpool-gateway) · SV2 Mining over Tor
 
