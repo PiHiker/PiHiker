@@ -30,7 +30,15 @@ With two nearby radios running stock Meshtastic firmware, I initialized a wallet
 
 By reusing proof data cached at both stations, BarkMesh compressed one incoming Ark reply from 55,934 to 1,610 bytes, **a 97% reduction** before radio framing.
 
-On Meshtastic’s Short Turbo preset, four Mainnet sends took **6.1–24.5 seconds** from approval to debit in my wallet. The fastest incoming payment took **about 6 seconds** from the gateway alert to verified credit. That timer excludes the wait for the alert.
+**[Fastest recorded radio payments](https://github.com/PiHiker/bark-mesh/blob/main/docs/results/README.md)**
+
+| Payment network | Send · approval to wallet confirmation | Receive · gateway alert to wallet confirmation |
+| --- | ---: | ---: |
+| Ark on Mainnet | **6.1 s** | **≈6 s** |
+| Ark on Signet | **6.17 s** | **5.35 s** |
+| Lightning on Signet | **≈51 s** | **≈28 s** |
+
+Each time comes from a separate payment. Ark sends end at local debit. Lightning sends end when Bark reports the invoice paid. I tested Lightning once each way. Including the wait for the gateway alert, the Signet faucet payments took about 14 seconds to arrive over Ark and 38 seconds over Lightning.
 
 Bark can also [refresh expiring Ark funds over the radio](https://github.com/PiHiker/bark-mesh/blob/main/docs/results/history.md#automatic-renewal-over-two-radios). On Signet, I verified that one automatic refresh renewed nine outputs and extended the earliest expiry by 135 blocks. Mainnet refresh remains unverified.
 
