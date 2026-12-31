@@ -48,6 +48,14 @@ Bark can also [refresh expiring Ark funds over the radio](https://github.com/PiH
 
 [Try the offline demo](https://github.com/PiHiker/bark-mesh#try-it-offline) · [See the Mainnet results](https://github.com/PiHiker/bark-mesh/blob/main/docs/evidence.md#mainnet-results-on-stock-radios)
 
+### [Shhark](https://gitlab.com/PiHiker/shhark) · Self-hosted Ark wallet
+
+I built Shhark on Bark so you can manage an Ark wallet in your browser while keeping the keys on your own server. Shhark routes backend traffic through Tor and supports two-factor login and encrypted backups.
+
+Shhark is in development. Start with Signet test sats.
+
+[Self-hosting guide](https://gitlab.com/PiHiker/shhark/-/blob/shhark-main/SELF_HOSTED.md) · [Development status](https://gitlab.com/PiHiker/shhark/-/blob/shhark-main/RELEASE_STATUS.md)
+
 ### [ArkAPI](https://arkapi.dev/) · Pay per call
 
 ArkAPI brings Bitcoin data, security checks, OSINT lookups, and OpenAI-compatible chat under one pay-per-call service. No account is required. Fund paid calls with mainnet sats over Ark or Lightning, with Tor and I2P access available. The [GitHub repository](https://github.com/PiHiker/arkapi) is the earlier Signet implementation.
