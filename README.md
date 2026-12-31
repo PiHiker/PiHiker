@@ -50,7 +50,7 @@ Bark can also [refresh expiring Ark funds over the radio](https://github.com/PiH
 
 ### [Shhark](https://gitlab.com/PiHiker/shhark) · Self-hosted Ark wallet
 
-I built Shhark on Bark so you can manage an Ark wallet in your browser while keeping the keys on your own server. Shhark routes backend traffic through Tor and supports two-factor login and encrypted backups.
+Shhark is a fork of [Bark Web](https://gitlab.com/ark-bitcoin/bark-web), the web wallet developed by [Second](https://second.tech/) and its contributors. You can manage your Ark wallet in a browser while keeping the keys on your own server. Shhark routes backend traffic through Tor and supports two-factor login and encrypted backups.
 
 Shhark is in development. Start with Signet test sats.
 
