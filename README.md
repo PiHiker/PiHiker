@@ -50,7 +50,14 @@ Bark can also [refresh expiring Ark funds over the radio](https://github.com/PiH
 
 ### [Shhark](https://gitlab.com/PiHiker/shhark) · Self-hosted Ark wallet
 
-Shhark is a fork of [Bark Web](https://gitlab.com/ark-bitcoin/bark-web), the web wallet developed by [Second](https://second.tech/) and its contributors. You can manage your Ark wallet in a browser while keeping the keys on your own server. Shhark routes backend traffic through Tor and supports two-factor login and encrypted backups.
+Shhark is a fork of [Bark Web](https://gitlab.com/ark-bitcoin/bark-web), the web wallet developed by [Second](https://second.tech/) and its contributors. You can manage your Ark wallet in a browser while keeping the keys on your own server.
+
+- **Multi-factor authentication (MFA)** pairs your password with an authenticator app (TOTP) or a FIDO2/WebAuthn security key such as a YubiKey. Sensitive actions require fresh approval.
+- **Tor-only payment routing** in the Docker deployment blocks wallet requests if Tor goes down. The Privacy Center shows routing checks and observed Tor circuits.
+- **Encrypted messaging** supports direct connections over Tor and relay delivery over Tor, I2P, or both. I2P is optional and applies to messages only.
+- **Bitcoin payments** include Ark, Lightning, and on-chain transfers, with support for Silent Payments and Payjoin v2.
+- **Wallet management** includes Ark output refresh, separate Signet and Mainnet wallets, encrypted backups, and an automatic inactivity lock.
+- **Optional AI agent access** uses scoped MCP permissions. You can review payment requests yourself or set daily and per-payment spending limits.
 
 Shhark is in development. Start with Signet test sats.
 
