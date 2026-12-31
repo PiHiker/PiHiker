@@ -28,6 +28,10 @@ I built BarkMesh so a Bark wallet can send and receive bitcoin with only a LoRa 
 
 With two nearby radios running stock Meshtastic firmware, I initialized a wallet over LoRa, received 21 sats on Bitcoin Mainnet, and sent them back.
 
+By reusing proof data cached at both stations, BarkMesh compressed one incoming Ark reply from 55,934 to 1,610 bytes, **a 97% reduction** before radio framing.
+
+On Meshtastic’s Short Turbo preset, four Mainnet sends took **6.1–24.5 seconds** from approval to debit in my wallet. The fastest incoming payment took **about 6 seconds** from the gateway alert to verified credit. That timer excludes the wait for the alert.
+
 Bark can also [refresh expiring Ark funds over the radio](https://github.com/PiHiker/bark-mesh/blob/main/docs/results/history.md#automatic-renewal-over-two-radios). On Signet, I verified that one automatic refresh renewed nine outputs and extended the earliest expiry by 135 blocks. Mainnet refresh remains unverified.
 
 [Try the offline demo](https://github.com/PiHiker/bark-mesh#try-it-offline) · [See the Mainnet results](https://github.com/PiHiker/bark-mesh/blob/main/docs/evidence.md#mainnet-results-on-stock-radios)
