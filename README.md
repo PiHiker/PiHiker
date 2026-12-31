@@ -24,9 +24,11 @@ ArkPool may have been the first Bitcoin mining pool to offer native Stratum V2 (
 
 ### [BarkMesh](https://github.com/PiHiker/bark-mesh) · Off-grid Bitcoin payments over Meshtastic
 
-I built BarkMesh to test whether a Bitcoin wallet could send and receive payments with only a radio link. The Bark wallet keeps its keys and signs locally. A paired gateway connects to Ark, a Bitcoin Layer 2 protocol, over Tor.
+I built BarkMesh so a Bark wallet can send and receive bitcoin with only a LoRa radio link. The wallet keeps its keys and signs locally. TLS 1.3 encrypts traffic between the wallet and its paired gateway using a hybrid post-quantum key exchange (X25519 + ML-KEM-768). The gateway reaches Ark, a Bitcoin Layer 2 protocol, over Tor by default.
 
-In a bench test with two nearby radios running stock Meshtastic firmware, I initialized a wallet over the radio link, received 21 sats on Bitcoin Mainnet, and sent them back.
+With two nearby radios running stock Meshtastic firmware, I initialized a wallet over LoRa, received 21 sats on Bitcoin Mainnet, and sent them back.
+
+Bark can also [refresh expiring Ark funds over the radio](https://github.com/PiHiker/bark-mesh/blob/main/docs/results/history.md#automatic-renewal-over-two-radios). On Signet, I verified that one automatic refresh renewed nine outputs and extended the earliest expiry by 135 blocks. Mainnet refresh remains unverified.
 
 [Try the offline demo](https://github.com/PiHiker/bark-mesh#try-it-offline) · [See the Mainnet results](https://github.com/PiHiker/bark-mesh/blob/main/docs/evidence.md#mainnet-results-on-stock-radios)
 
