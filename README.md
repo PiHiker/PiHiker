@@ -22,6 +22,8 @@ The gateway sits between a miner and [ArkPool](https://arkpool.org/). It sends p
 
 ArkPool may have been the first Bitcoin mining pool to offer native Stratum V2 (SV2) over a Tor onion service. The [gateway documentation](https://gitlab.com/arkpool/arkpool-gateway/-/blob/main/docs/NATIVE_V2.md) describes the connection; historical priority is unconfirmed.
 
+ArkPool's pool infrastructure also [supports DATUM-backed mining](https://arkpool.org/). Home miners have nothing extra to set up: they still connect through the gateway, which reaches the pool using SV2 over Tor.
+
 [Read the gateway guide](https://gitlab.com/arkpool/arkpool-gateway#readme) · [GitHub mirror](https://github.com/PiHiker/arkpool-gateway)
 
 ### [BarkMesh](https://github.com/PiHiker/bark-mesh) · Off-grid Bitcoin payments over Meshtastic
