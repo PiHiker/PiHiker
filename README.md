@@ -22,6 +22,14 @@ ArkPool may have been the first Bitcoin mining pool to offer native Stratum V2 (
 
 [Read the gateway guide](https://gitlab.com/arkpool/arkpool-gateway#readme) · [GitHub mirror](https://github.com/PiHiker/arkpool-gateway)
 
+### [BarkMesh](https://github.com/PiHiker/bark-mesh) · Off-grid Bitcoin payments over Meshtastic
+
+I built BarkMesh to test whether a Bitcoin wallet could send and receive payments with only a radio link. The Bark wallet keeps its keys and signs locally. A paired gateway connects to Ark, a Bitcoin Layer 2 protocol, over Tor.
+
+In a bench test with two nearby radios running stock Meshtastic firmware, I initialized a wallet over the radio link, received 21 sats on Bitcoin Mainnet, and sent them back.
+
+[Try the offline demo](https://github.com/PiHiker/bark-mesh#try-it-offline) · [See the Mainnet results](https://github.com/PiHiker/bark-mesh/blob/main/docs/evidence.md#mainnet-results-on-stock-radios)
+
 ### [ArkAPI](https://arkapi.dev/) · Pay per call
 
 ArkAPI brings Bitcoin data, security checks, OSINT lookups, and OpenAI-compatible chat under one pay-per-call service. No account is required. Fund paid calls with mainnet sats over Ark or Lightning, with Tor and I2P access available. The [GitHub repository](https://github.com/PiHiker/arkapi) is the earlier Signet implementation.
